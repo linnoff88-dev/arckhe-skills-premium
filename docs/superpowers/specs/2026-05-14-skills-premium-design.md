@@ -19,7 +19,7 @@ Curso sobre como construir, otimizar e manter skills de alta qualidade no Claude
 ## Estrutura de Arquivos
 
 ```
-skills-premium/
+arckhe-skills-premium/
 ├── index.html                      # Landing page
 └── curso/
     ├── trilha1/                    # Fundamentos (Emerald)

@@ -19,7 +19,7 @@ Antes de criar qualquer página, ler:
 ## Estrutura de Arquivos
 
 ```
-/home/nmaldaner/projetos/skills-premium/
+/home/nmaldaner/projetos/arckhe-skills-premium/
 ├── index.html
 ├── doc/                          (já existe — imagens dos infográficos)
 └── curso/
@@ -333,11 +333,11 @@ git push -u origin main
 - [ ] **Step 2: Habilitar GitHub Pages via API**
 
 ```bash
-gh api repos/linnoff88-dev/skills-premium/pages \
+gh api repos/linnoff88-dev/arckhe-skills-premium/pages \
   --method POST \
   -f source.branch=main \
   -f source.path=/ 2>/dev/null || \
-gh api repos/linnoff88-dev/skills-premium/pages \
+gh api repos/linnoff88-dev/arckhe-skills-premium/pages \
   --method PUT \
   -f source.branch=main \
   -f source.path=/
@@ -346,7 +346,7 @@ gh api repos/linnoff88-dev/skills-premium/pages \
 - [ ] **Step 3: Verificar URL do GitHub Pages**
 
 ```bash
-gh api repos/linnoff88-dev/skills-premium/pages | python3 -c "import sys,json; p=json.load(sys.stdin); print(p.get('html_url',''))"
+gh api repos/linnoff88-dev/arckhe-skills-premium/pages | python3 -c "import sys,json; p=json.load(sys.stdin); print(p.get('html_url',''))"
 ```
 
 - [ ] **Step 4: Enviar notificaçêo via openpcbot**
